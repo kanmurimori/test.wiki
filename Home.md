@@ -32,11 +32,8 @@ This is a `code` desu.
 [Google](google.com)
 # 图片
 ![tinkle](https://cs.sankakucomplex.com/data/preview/ec/b8/ecb86d51bbefc6598fe1c886a2e12a30.jpg)
-
-<div  align="center">    
-![tinkle](https://cs.sankakucomplex.com/data/preview/ec/b8/ecb86d51bbefc6598fe1c886a2e12a30.jpg)
-</div>
-
+# 表格
 A|B
--:|:-
+-|-
 a|b
+
