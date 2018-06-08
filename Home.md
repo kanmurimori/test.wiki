@@ -3,6 +3,7 @@
 **thx** GitHub提供的平台＆ ~E-hentai提供的図床~ ＆隔壁dalao写的文章、謝謝茄子。  
 ***
 編者簡介→ 萌新一只。   
-tg連係→ [@kanmurimoriyasushi](https://t.me/kanmurimoriyasushi)   
+####繋係
+tg繋係→ [@kanmurimoriyasushi](https://t.me/kanmurimoriyasushi)   
 tg群組→ [@chatto](https://t.me/chatto)  
 
