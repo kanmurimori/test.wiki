@@ -36,4 +36,7 @@ This is a `code` desu.
 A|B
 -|-
 a|b
+# 计划
+- [x] OK
+- [ ] NG
 
