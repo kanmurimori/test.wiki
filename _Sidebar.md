@@ -1,7 +1,7 @@
 ## [[Welcome Page|Home]]  
 
 ## 个人随写  
-  *[[高中化学乱扯|kchemical]]
+  * [[高中化学瞎扯|kchemical]]
 ## 語言学習  
   * [[日本語|nihongo]]  
     * 声
