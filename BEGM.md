@@ -1,8 +1,3 @@
-
-
-test  
-
-
 <h1 id="BEGM">Base Easy GitHub Markdown</h1>  
 
 # 标题
