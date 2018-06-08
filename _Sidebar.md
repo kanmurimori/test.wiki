@@ -1,4 +1,4 @@
-[[Welcome Page|Home]]  
+###[[Welcome Page|Home]]  
 
 * 个人随写  
 * 語言学習
