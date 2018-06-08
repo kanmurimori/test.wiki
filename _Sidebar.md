@@ -1,4 +1,4 @@
 * 个人随写  
   * -[ ] [[日本語|日本語]]
-* [[个人GitHub研究|GitHub]] ([[?|wiki-GitHub-info]])
+* 个人GitHub研究
   * -[ ] [[BaseEasyG.H.M.D.|BEGM]]
