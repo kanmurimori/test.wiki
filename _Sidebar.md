@@ -9,4 +9,4 @@
     * 字
     * 詞
     * 文
-  * [[Markdown (GitHub)|BEGM]]
+  * [[Markdown (GitHub)|BEGM]]  
