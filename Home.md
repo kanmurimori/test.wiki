@@ -4,3 +4,5 @@
 ***
 編者簡介→ 萌新一只。  
 tg群組→ [kanmurimoriyasushi](https://t.me/chatto)
+
+HP₃O₁₀—C₅H₁₀O₄—C₅H₅N₅ (dATP 三燐酸脱酸腺苷)
