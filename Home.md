@@ -3,7 +3,8 @@
 **thx** GitHub提供的平台＆ ~E-hentai提供的図床~ ＆隔壁dalao写的文章、謝謝茄子。  
 ***
 ### 砕言
-編者簡介→ 萌新一只。   
+編者簡介→ 萌新一只。  
+wiki想修改的話随便改、改好感謝、改壊History都没事儿。
 ***
 ### 繋係  
 tg繋係→ [@kanmurimoriyasushi](https://t.me/kanmurimoriyasushi)   
