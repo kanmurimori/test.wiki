@@ -3,4 +3,4 @@
 * 个人GitHub研究  
   * [[BaseEasyG.H.M.D.|BEGM]]
 * 笑談風声  
-  * [tg](http://tg.me/chatto)
+  * [tg](http://t.me/chatto)
