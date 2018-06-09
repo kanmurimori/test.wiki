@@ -1,7 +1,7 @@
 ## [[Welcome Page|Home]]  
 
 ## 個人随写  
-  * [[破事水|water]]
+  * [[破事水]]
   * [[高中化学瞎扯|kchemical]]
 ## 語言学習  
   * [[日本語|nihongo]]  
