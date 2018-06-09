@@ -1,0 +1,2 @@
+![IMA_0.1 IPA 2018](https://e-hentai.org/s/6f21238ac5/1236438-2)
+PDF下載→ [PDF_0.1　Reproduction of The International Phonetic Alphabet](http://linguistics.ucla.edu/people/keating/IPA/IPA_Kiel_2018_full.pdf)
