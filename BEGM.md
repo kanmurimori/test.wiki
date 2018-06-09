@@ -43,6 +43,7 @@ This is a `code` desu.
 <https://google.com>  
 <a@b.com>  
 [Google](google.com)
+[[Google|google.com]]
 # 图片
 ![tinkle](https://cs.sankakucomplex.com/data/preview/ec/b8/ecb86d51bbefc6598fe1c886a2e12a30.jpg)
 # 表格
