@@ -7,7 +7,7 @@
 wiki想修改的話随便改、改好感謝、改壊就History都没事儿。  
 内容的話特別中二、尽量用Ｊ圈漢字、如果没有漢字対応的話会用Ｃ圈漢字。  
 目前手辺問題、所有関於`git`都做不了、所以wiki效果就不怎麼好了（特別是旁辺那个Sidebar）。  
-関於原創知識的話（応該没多少）、完全的遵守 [[CC BY-NS-SA 4.0|https://creativecommons.org]] 。
+関於原創知識的話（応該没多少）、完全的遵守 [[CC BY-NS-SA 4.0|https://creativecommons.org]] 、随便用。
 ***
 ### 繋係  
 tg繋係→ [@kanmurimoriyasushi](https://t.me/kanmurimoriyasushi)   
