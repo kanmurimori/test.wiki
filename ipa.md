@@ -4,6 +4,7 @@
 ● 引用材料発生変化    
   
 >参与者一覧（如果祢改動頁面的話把id留下）：@kanmurimoriyasushi
+***
 # ＩＰＡ声音表記
 　　`国際音声記号`（英:International Phonetic Alphabet(IPA)）是[[国際音声学会|https://www.internationalphoneticassociation.org]]的一個項目、可以利用他将声音信息中的語言声音転化為文字信息。
 ![IMA_0.1 IPA 2018](http://linguistics.ucla.edu/people/keating/IPA/IPA_Kiel_2018_full_0300.png)
