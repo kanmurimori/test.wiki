@@ -1,5 +1,5 @@
 ><img src="https://i.loli.net/2018/06/11/5b1d5d52abd4b.png" width=80 height=80 />【未完成的頁面】  
-●我予計中招假期時能写完哉(ｶﾅ)。
+●我予計中招假期時能写完哉(ｶﾅ)。  
 ><img src="https://i.loli.net/2018/06/10/5b1d372475a9f.png" width=80 height=70 />【長期編集需要】  
 ● 引用材料発生変化    
   
