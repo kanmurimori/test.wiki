@@ -14,7 +14,7 @@ PDF下載→ [PDF_001　Reproduction of The International Phonetic Alphabet](htt
 ## 母音のＩＰＡ
 /|前舌|前舌め|中舌|後舌め|後舌
 -|-|-|-|-|-
-狭||i̠・|　・ɯ̧̈||　・ɯ̧
+狭||i̠・|　・ɯ̧̈|　・ɯ̧̟|
 広めの狭|||||
 半狭|||||ǫ・
 中央|e̞・||||
