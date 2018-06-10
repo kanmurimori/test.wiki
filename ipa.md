@@ -1,4 +1,4 @@
-><img src="http://37.48.124.86/im/935edba2ccea910edc42ddf6059181804545b80e-198477-512-448-png/424599-b102b389ffc32e1edde871fe2363b35b91d1fb09/175389494_090618233311.png?dl=1" width=80 height=70 />【長期編集需要】  
+><img src="http://37.48.124.86/im/935edba2ccea910edc42ddf6059181804545b80e-198477-512-448-png/424612-e200053b6701e7fc3372772910393d29854ebc31/175389494_090618233311.png?dl=1" width=80 height=70 />【長期編集需要】  
 ● 引用材料発生変化    
   
 >参与者一覧（如果祢改動頁面的話把id留下）：@kanmurimoriyasushi
