@@ -1,10 +1,10 @@
-><img src="http://37.48.124.86/im/935edba2ccea910edc42ddf6059181804545b80e-198477-512-448-png/424612-e200053b6701e7fc3372772910393d29854ebc31/175389494_090618233311.png?dl=1" width=80 height=70 />【長期編集需要】  
+><img src="https://i.loli.net/2018/06/10/5b1d372475a9f.png" width=80 height=70 />【長期編集需要】  
 ● 引用材料発生変化    
   
 >参与者一覧（如果祢改動頁面的話把id留下）：@kanmurimoriyasushi
 # ＩＰＡ声音表記
 　　`国際音声記号`（英:International Phonetic Alphabet(IPA)）是[[国際音声学会|https://www.internationalphoneticassociation.org]]的一個項目、可以利用他将声音信息中的語言声音転化為文字信息。
-![IMA_0.1 IPA 2018](http://109.236.83.120/lin/61295588/6f21238ac52e1803af7e04fb7d532d85cedcec79-2371679-10200-13200-png/1280/1bsixnp93m5/IPA_Kiel_2018_full_1200.jpg)
+![IMA_0.1 IPA 2018](http://linguistics.ucla.edu/people/keating/IPA/IPA_Kiel_2018_full_0300.png)
 <div  align="center">
 IMA_001　IPA 2018  
 </div>
