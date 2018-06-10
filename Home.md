@@ -9,7 +9,7 @@ wiki想修改的話随便改、改好感謝、改壊就History都没事儿。
 関於原創知識的話（応該没多少）、完全的遵守 [[CC BY-NS-SA 4.0|https://creativecommons.org]] 、随便用。
 ***
 ### 問題
-- [ ] 目前手辺問題、所有関於`git`都做不了、所以wiki效果就不怎麼好了（特別是旁辺那个Sidebar）。  
+- [ ] 目前手辺問題、所有関於`git`都做不了、特別是旁辺那个Sidebar。  
 - [ ] 由於元素没有定位、導至元素与元素之間接合效果不好。  
 ・ 感謝大佬@RainSlide的`position:relative;`建議 ~（可惜我是萌新）~
 ***
