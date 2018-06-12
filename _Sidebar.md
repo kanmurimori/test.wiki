@@ -13,6 +13,7 @@
       * [[仮名|kana]]
       * [[漢字|kanji]]
       * [[羅馬字|rōmaji]]
+      * [[記号|kigō]]
     * 詞
     * 文
   * [[Markdown (GitHub)|BEGM]]  
