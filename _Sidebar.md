@@ -12,6 +12,7 @@
       * [[漢字|kanji]]
       * [[約物|yakumono]]
       * [[羅馬字|rōmaji]]
+      * [[表記|]]
     * 詞
     * 文
   * [[Markdown (GitHub)|BEGM]]  
