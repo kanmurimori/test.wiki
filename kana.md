@@ -1,3 +1,6 @@
+><img src="https://i.loli.net/2018/06/11/5b1d5d52abd4b.png" width=80 height=80 />【未完成的頁面】  
+●本月任务  
+  
 ><img src="https://i.loli.net/2018/06/13/5b20aa5d9c65c.png" width=80 height=80 />【頁面問題存在】  
 ●Unicode10.0 有り  
 ●Unicode未収録/計画外字符
