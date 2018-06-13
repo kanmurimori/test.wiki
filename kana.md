@@ -1,3 +1,5 @@
 ## 万葉仮名・変体仮名  
 ![](http://dl.ndl.go.jp/view/jpegOutput?itemId=info%3Andljp%2Fpid%2F874411&contentNo=5&outputScale=2)
 IMA_00X　（？）永楽屋東四郎等『万葉集略解₅₋₂』
+万葉仮名「… 余能奈可波．牟奈之伎母乃等．志流等伎子．…」
+変体仮名「… よのな𛀙𛂞．むな𛁅き𛀋のと．𛁈るとき𛁅．． …」（Unicode 10.0.0）
