@@ -2,7 +2,7 @@
 ●Unicode10.0 有り  
   
 
-## 万葉仮名・変体仮名（主要的歴史仮名表記）  
+## 万葉仮名・変体仮名（主要的歴史仮名[[表記|byōki]]）  
 ![](http://dl.ndl.go.jp/view/jpegOutput?itemId=info%3Andljp%2Fpid%2F874411&contentNo=5&outputScale=2)
 <div  align="center">
   <h6>
