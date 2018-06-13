@@ -10,8 +10,8 @@
     * 字
       * [[仮名|kana]]
       * [[漢字|kanji]]
-      * [[約物|yakumono]]
       * [[羅馬字|rōmaji]]
+      * [[約物|yakumono]]
       * [[表記|byōki]]
     * 詞
     * 文
