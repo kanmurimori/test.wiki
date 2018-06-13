@@ -1,3 +1,3 @@
 ## 万葉仮名・変体仮名  
-![](https://i.loli.net/2018/06/12/5b1f61a96a6fe.jpeg)
+![](http://dl.ndl.go.jp/view/jpegOutput?itemId=info%3Andljp%2Fpid%2F874411&contentNo=5&outputScale=2)
 IMA_00X　（？）『万葉集略解₅₋₉』
