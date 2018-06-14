@@ -2,7 +2,7 @@
 ●本月任务  
   
 ><img src="https://i.loli.net/2018/06/13/5b20aa5d9c65c.png" width=80 height=80 />【頁面問題存在】  
-●Unicode10.0 有り  
+●Unicode10.0  
 ●Unicode未収録/計画外字符
   
 ## 仮名一覧
