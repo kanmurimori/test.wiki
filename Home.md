@@ -15,4 +15,6 @@ Wiki想修改的話随便改、改好感謝、改壊就History都没事儿。
 tg繋係→ [@kanmurimoriyasushi](https://t.me/kanmurimoriyasushi)   
 tg群組→ [@chatto](https://t.me/chatto)  
   
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Cc-by-nc-sa_icon.svg/240px-Cc-by-nc-sa_icon.svg.png)
+<div align="right">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Cc-by-nc-sa_icon.svg/240px-Cc-by-nc-sa_icon.svg.png" width=60 height=21 />
+</div>
