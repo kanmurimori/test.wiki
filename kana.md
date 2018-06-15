@@ -110,7 +110,7 @@
 ![](http://dl.ndl.go.jp/view/jpegOutput?itemId=info%3Andljp%2Fpid%2F874411&contentNo=5&outputScale=2)
 <div  align="center">
   <h6>
-IMA_00X　（？）永楽屋東四郎等『万葉集略解₅₋₂』  
+IMA_00X　（？）永楽屋東四郎等『万葉集略解』  
   </h6>
 </div>  
 
@@ -118,4 +118,4 @@ IMA_00X　（？）永楽屋東四郎等『万葉集略解₅₋₂』
 変体仮名「… よのな𛀙𛂞．むな𛁅き𛀋のと．𛁈るとき𛁅．． …」  
   
 ><img src="https://i.loli.net/2018/06/14/5b228acad9200.png" width=80 height=75 />【参考文献】  
-（？）永楽屋東四郎等『万葉集略解₅₋₂』
+（？）永楽屋東四郎等『万葉集略解』
