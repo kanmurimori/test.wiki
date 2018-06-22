@@ -8,7 +8,8 @@
 `ゴシック・アンド・ロリータ (Gothic & Lolita)`以「悪く」表現的Lolita f.。  
 色　[[緋|https://picclick.com/1-4-MSD-DOD-BJD-evening-dress-skirt-Suit-261723432675.html]]・[[紫|https://www.pinterest.com/pin/676243700268505001]]・[[白|https://matome.naver.jp/m/odai/2142591789972885201]]・[[黒|https://m.milanoo.jp/Gothic-Black-Lolita-One-Piece-Dress-Long-Hime-Sleeves-Lace-Up-Layers-Lace-Trim-p316804.html]]  
 ### 　派生　制服・メイド服
-`メイド服 (Maid costumes)`ゴスロリ的一個派生。
+`メイド服 (Maid costumes)`ゴスロリ的一個(按照様式)派生。（這麼説会被直lo癌打  
+大致是没有Lolita那様的装飾、易損耗破壊不能日常穿的那種。
 「ゴスロリ」与「メイド服」区別「本物(ファッション)」与「コスプレ」類似。  
 首先是用途的区別、前者是服装風格、後者是組織的織能所属等的表現。  
 其次的質量的区別、素材→ ロリータ>コスプレ>制服　生地→ ロリータ>制服>コスプレ。  
